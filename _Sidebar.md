@@ -4,10 +4,10 @@
 ### <img src="https://github.com/up-board/up-community/blob/main/images/logo_frontpage_up-300x225.png" height = "20"  ></img>[Home](https://github.com/up-board/up-community/wiki)
 
 * [**Overview**](https://github.com/up-division/up-ai/wiki#overview)
-* [**Hardware**]
+* [**Hardware**](https://github.com/up-division/up-ai/wiki#system-requirements)
   * [**UP Products**](https://github.com/up-division/up-ai/wiki#hardware-compatibility)
   * [**AI Accelerators**](https://github.com/up-division/up-ai/wiki#supported-ai-accelerators)
-* [**Software**]
+* [**Software**](https://github.com/up-division/up-ai/wiki#operating-system-support)
   * [**Operating Systems**](https://github.com/up-division/up-ai/wiki#operating-system-support)
 * [**Features**](https://github.com/up-division/up-ai/wiki#features)
   * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
