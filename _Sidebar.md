@@ -1,0 +1,18 @@
+
+***
+> ## UP AI Toolkit Wiki
+### <img src="https://github.com/up-board/up-community/blob/main/images/logo_frontpage_up-300x225.png" height = "20"  ></img>[Home](https://github.com/up-board/up-community/wiki)
+
+* [**Overview**](https://github.com/up-division/up-ai/wiki#overview)
+* [**Hardware**]
+  * [**UP Products**](https://github.com/up-division/up-ai/wiki#hardware-compatibility)
+  * [**AI Accelerators**](https://github.com/up-division/up-ai/wiki#supported-ai-accelerators)
+* [**Software**]
+  * [**Operating Systems**](https://github.com/up-division/up-ai/wiki#operating-system-support)
+* [**Features**](https://github.com/up-division/up-ai/wiki#features)
+  * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
+  * [**Object Detection**](https://github.com/up-division/up-ai/wiki#object-detection)
+* [**Quick Start Guide**](https://github.com/up-division/up-ai/wiki#quick-start-guide)
+  * [**Windows**](https://github.com/up-division/up-ai/wiki#windows-installation)
+  * [**Linux**](https://github.com/up-division/up-ai/wiki#linux-installation)
+***
