@@ -32,6 +32,8 @@ Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 - Enable natural conversational flow
 - Handle complex semantic and grammatical structures
 
+![chatbot](https://github.com/up-division/up-ai/blob/master/images/chatbot.PNG)
+
 ### Object Detection
 Real-time object detection capabilities include:
 - Live video and camera feed processing
@@ -39,7 +41,13 @@ Real-time object detection capabilities include:
 - Support for various object classes (people, vehicles, animals, etc.)
 - Real-time performance optimization
 
-⭐ The default camera index is set to 0, which corresponds to the first camera device.
+Note: The default camera index is set to 0, which corresponds to the first camera device.
+
+⭐ You can press 'C' to view CPU usage, press 'M' to view memory usage, or press 'A' to view both CPU and memory usage together.
+<p align="left">
+  <img src="https://github.com/up-division/up-ai/blob/master/images/noHWM.PNG" width="45%" />
+  <img src="https://github.com/up-division/up-ai/blob/master/images/HWM.PNG" width="45%" />
+</p>
 
 ## Quick Start Guide
 ### Windows Installation
