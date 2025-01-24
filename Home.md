@@ -39,15 +39,17 @@ Real-time object detection capabilities include:
 - Support for various object classes (people, vehicles, animals, etc.)
 - Real-time performance optimization
 
+⭐ The default camera index is set to 0, which corresponds to the first camera device.
+
 ## Quick Start Guide
 ### Windows Installation
-1. Run `prepare.bat` as administrator
+1. Run `prepare.bat`
    - System reboot required after installation
    - Internet connection required
-2. Run `build_run-space` as administrator
-   - Select option "2" for automatic installation
-   - Or choose specific test type
-3. Launch application with `Start_app.bat` as administrator
+2. Run `build_run-space`
+   - Select option "2" for automatic installation or choose specific test type
+   - Internet connection required
+3. Launch application with `Start_app.bat`
    - Follow prompts to select demo type and hardware
 
 ### Linux Installation
