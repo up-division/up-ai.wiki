@@ -23,6 +23,7 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 |:-------------:|:--------------------:|:-------------------:|:------------:|:------------:|
 | Hailo 8       | ✅                  | ✅                 | ✅           | ❌          |
 | Intel NPU     | ❌                  | ✅                 | ✅           | ✅          |
+| Intel  GPU    | ✅                  | ✅                 | ✅           | ✅          |
 | Nvidia GPU    | ✅                  | ✅                 | ✅           | ✅          |
 
 ## Features
