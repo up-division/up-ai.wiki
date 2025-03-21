@@ -34,7 +34,7 @@ Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 - Enable natural conversational flow
 - Handle complex semantic and grammatical structures
 
-![chatbot](https://github.com/up-division/up-ai/blob/master/images/chatbot.PNG)
+![chatbot](https://github.com/up-division/up-ai/blob/master/docs/images/chatbot.PNG)
 
 ### Object Detection
 Real-time object detection capabilities include:
@@ -47,8 +47,8 @@ Note: The default camera index is set to 0, which corresponds to the first camer
 
 ⭐ You can press 'C' to view CPU usage, press 'M' to view memory usage, or press 'A' to view both CPU and memory usage together.
 <p align="left">
-  <img src="https://github.com/up-division/up-ai/blob/master/images/noHWM.PNG" width="45%" />
-  <img src="https://github.com/up-division/up-ai/blob/master/images/HWM.PNG" width="45%" />
+  <img src="https://github.com/up-division/up-ai/blob/master/docs/images/noHWM.PNG" width="45%" />
+  <img src="https://github.com/up-division/up-ai/blob/master/docs/images/HWM.PNG" width="45%" />
 </p>
 
 ## Quick Start Guide
