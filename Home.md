@@ -5,12 +5,21 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 
 ## System Requirements
 ### Hardware Compatibility
-- AAEON Series Support:
-  - UP Series
-  - UPX Series
-  - UPN Series
-  - UPS Series
-  - UPV Series
+* UP Squared
+* UP Squared Pro
+* UP Squared V2
+* UP Core Plus
+* UP Xtreme
+* UP Xtreme i11
+* UP Xtreme i12
+* UP Xtreme i14
+* UP Squared 6000
+* UP 4000
+* UP 7000
+* UP 7100
+* UP Element i12
+* UP Squared Pro 7000
+* UP Squared i12
 
 ### Supported AI Accelerators
 - Hailo 8
@@ -25,6 +34,34 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 | Intel NPU     | ❌                  | ✅                 | ✅           | ✅          |
 | Intel  GPU    | ✅                  | ✅                 | ✅           | ✅          |
 | Nvidia GPU    | ✅                  | ✅                 | ✅           | ✅          |
+
+## Quick Start Guide
+### Windows Installation
+1. Navigate to installation directory: up-ai
+2. Run `prepare.bat`
+   - System reboot required after installation
+   - Internet connection required
+3. Launch application with `Start_app.bat`
+   - Follow prompts to select demo type and hardware
+
+### Linux Installation
+1. Navigate to installation directory:
+    ```bash
+    cd up-ai
+    ```
+2. Give `prepare.sh` and `start_app.sh` execution permissions
+    ```bash
+    chmod +x prepare.sh start_app.sh
+    ```
+3. Run `prepare.sh`
+    - Select option "2" for automatic installation
+    - System reboot required after installation
+    - Internet connection required
+4. Launch application with `start_app.sh`
+    - Follow prompts to select demo type and hardware
+    ```bash
+    ./start_app.sh
+    ```
 
 ## Features
 ### Chatbot
@@ -50,33 +87,3 @@ Note: The default camera index is set to 0, which corresponds to the first camer
   <img src="https://github.com/up-division/up-ai/blob/master/docs/images/noHWM.PNG" width="45%" />
   <img src="https://github.com/up-division/up-ai/blob/master/docs/images/HWM.PNG" width="45%" />
 </p>
-
-## Quick Start Guide
-### Windows Installation
-1. Run `prepare.bat`
-   - System reboot required after installation
-   - Internet connection required
-2. Run `build_run-space`
-   - Select option "2" for automatic installation or choose specific test type
-   - Internet connection required
-3. Launch application with `Start_app.bat`
-   - Follow prompts to select demo type and hardware
-
-### Linux Installation
-1. Navigate to installation directory:
-    ```bash
-    cd up-ai/linux_multiframework_installation
-    ```
-2. Give `prepare.sh` and `start_app.sh` execution permissions
-    ```bash
-    chmod +x prepare.sh start_app.sh
-    ```
-3. Run `prepare.sh`
-    - Select option "2" for automatic installation
-    - System reboot required after installation
-    - Internet connection required
-4. Launch application with `start_app.sh`
-    - Follow prompts to select demo type and hardware
-    ```bash
-    ./start_app.sh
-    ```
