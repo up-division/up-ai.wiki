@@ -15,4 +15,6 @@
 * [**Features**](https://github.com/up-division/up-ai/wiki#features)
   * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
   * [**Object Detection**](https://github.com/up-division/up-ai/wiki#object-detection)
+  * [**Benchmark tools**](https://github.com/up-division/up-ai/wiki#benchmark-tools)
+  * [**Model converter**](https://github.com/up-division/up-ai/wiki#model-converter)
 ***
