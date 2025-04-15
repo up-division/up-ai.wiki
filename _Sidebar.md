@@ -9,10 +9,10 @@
   * [**AI Accelerators**](https://github.com/up-division/up-ai/wiki#supported-ai-accelerators)
 * [**Software**](https://github.com/up-division/up-ai/wiki#operating-system-support)
   * [**Operating Systems**](https://github.com/up-division/up-ai/wiki#operating-system-support)
-* [**Features**](https://github.com/up-division/up-ai/wiki#features)
-  * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
-  * [**Object Detection**](https://github.com/up-division/up-ai/wiki#object-detection)
 * [**Quick Start Guide**](https://github.com/up-division/up-ai/wiki#quick-start-guide)
   * [**Windows**](https://github.com/up-division/up-ai/wiki#windows-installation)
   * [**Linux**](https://github.com/up-division/up-ai/wiki#linux-installation)
+* [**Features**](https://github.com/up-division/up-ai/wiki#features)
+  * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
+  * [**Object Detection**](https://github.com/up-division/up-ai/wiki#object-detection)
 ***
