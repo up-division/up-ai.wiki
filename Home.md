@@ -89,8 +89,8 @@ Note: The default camera index is set to 0, which corresponds to the first camer
 </p>
 
 ### Benchmark tools
-[OpenVINO Benchmark](https://github.com/up-division/up-ai/wiki/OPENVINO-Benchmark)
-
+- [OpenVINO Benchmark](https://github.com/up-division/up-ai/wiki/OPENVINO-Benchmark)
+- [Hailo Benchmark](https://github.com/up-division/up-ai/wiki/Hailo-Benchmark)
 ### Model converter
 #### Windows 
 
