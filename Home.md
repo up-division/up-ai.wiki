@@ -93,6 +93,7 @@ Note: The default camera index is set to 0, which corresponds to the first camer
 - [Hailo Benchmark](https://github.com/up-division/up-ai/wiki/Hailo-Benchmark)
 ### Model converter
 #### Windows 
-
+- For OpenVINO  
+  [Conventional Model Preparation](https://docs.openvino.ai/2025/openvino-workflow/model-preparation.html#)
 
 #### Linux
