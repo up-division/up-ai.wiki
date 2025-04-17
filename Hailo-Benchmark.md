@@ -5,7 +5,7 @@
     ```bash
     "c:\Program Files\HailoRT\bin\hailortcli.exe" benchmark <model_path> -t 60
     ```
-    ### ## # !!! Replace <model_path> with the path to your model file.
+    !!! Replace <model_path> with the path to your model file.
 
 
   <img src="https://github.com/up-division/up-ai/blob/master/docs/images/hailo_benchmark_1.png" width="100%" />
