@@ -97,6 +97,6 @@ Note: The default camera index is set to 0, which corresponds to the first camer
   [Conventional Model Preparation](https://docs.openvino.ai/2025/openvino-workflow/model-preparation.html#)
 
 #### Linux
-- For Hailo
-  [Conventional Model Preparation](https://github.com/up-division/up-ai/wiki/Hailo-Model-Conversion)
+- For Hailo  
+  [Hailo Model Conversion](https://github.com/up-division/up-ai/wiki/Hailo-Model-Conversion)
 
