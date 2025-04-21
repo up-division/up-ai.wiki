@@ -11,3 +11,9 @@
   <img src="https://github.com/up-division/up-ai/blob/master/docs/images/hailo_benchmark_1.png" width="100%" />
 
 # Linux 
+1. Run prepare.sh to install Hailo driver
+2. Run the HailoRT benchmark command
+    ```bash
+    hailortcli benchmark <model_name>
+    ```
+  <img src="https://github.com/up-division/up-ai/blob/master/docs/images/linux_hailo_benchmark_1.png" width="100%" />
