@@ -8,16 +8,13 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 * UP Squared
 * UP Squared Pro
 * UP Squared V2
-* UP Core Plus
-* UP Xtreme
 * UP Xtreme i11
 * UP Xtreme i12
 * UP Xtreme i14
 * UP Squared 6000
 * UP 4000
 * UP 7000
-* UP 7100
-* UP Element i12
+* UP 7100 Squared
 * UP Squared Pro 7000
 * UP Squared i12
 
@@ -63,7 +60,7 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
     ./start_app.sh
     ```
 
-## Features
+## AI Examples
 ### Chatbot
 Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 - Process and understand user text input
@@ -92,11 +89,6 @@ Note: The default camera index is set to 0, which corresponds to the first camer
 - [OpenVINO Benchmark](https://github.com/up-division/up-ai/wiki/OPENVINO-Benchmark)
 - [Hailo Benchmark](https://github.com/up-division/up-ai/wiki/Hailo-Benchmark)
 ### Model converter
-#### Windows 
-- For OpenVINO  
-  [Conventional Model Preparation](https://docs.openvino.ai/2025/openvino-workflow/model-preparation.html#)
-
-#### Linux
-- For Hailo  
-  [Hailo Model Conversion](https://github.com/up-division/up-ai/wiki/Hailo-Model-Conversion)
+- [OpenVINO Model Preparation](https://docs.openvino.ai/2025/openvino-workflow/model-preparation.html#)
+- [Hailo Model Conversion](https://github.com/up-division/up-ai/wiki/Hailo-Model-Conversion)
 
