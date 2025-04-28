@@ -12,7 +12,7 @@
 * [**Quick Start Guide**](https://github.com/up-division/up-ai/wiki#quick-start-guide)
   * [**Windows**](https://github.com/up-division/up-ai/wiki#windows-installation)
   * [**Linux**](https://github.com/up-division/up-ai/wiki#linux-installation)
-* [**Features**](https://github.com/up-division/up-ai/wiki#features)
+* [**AI Examples**](https://github.com/up-division/up-ai/wiki#ai-examples)
   * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
   * [**Object Detection**](https://github.com/up-division/up-ai/wiki#object-detection)
   * [**Benchmark tools**](https://github.com/up-division/up-ai/wiki#benchmark-tools)
