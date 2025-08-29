@@ -1,0 +1,12 @@
+### Windows Installation
+1. Navigate to installation directory: up-ai
+2. Run `prepare.bat`
+   - System reboot required after installation
+   - Internet connection required
+3. Launch application with `Start_app.bat`
+   - Follow prompts to select demo type and hardware
+
+### Demo
+1.  [Object Detection](https://github.com/up-division/up-ai/wiki/Object-Detection)  
+2.  [ChatBot](https://github.com/up-division/up-ai/wiki/Chatbot)  
+3.  [Edge-Ai-Sizing-Tool](https://github.com/up-division/up-ai/wiki/Edge-ai-sizing-tool) 
