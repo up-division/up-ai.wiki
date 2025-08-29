@@ -11,4 +11,4 @@
 ### Demo
 - [Object Detection](https://github.com/up-division/up-ai/wiki/Object-Detection)  
 - [ChatBot](https://github.com/up-division/up-ai/wiki/Chatbot)  
-- [Edge-Ai-Sizing-Tool](https://github.com/up-division/up-ai/wiki/Edge-ai-sizing-tool) 
+- [Edge-Ai-Sizing-Tool](https://github.com/up-division/up-ai/wiki/🧠Edge-Ai-Sizing-Tool) 
