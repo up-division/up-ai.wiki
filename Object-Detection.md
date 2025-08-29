@@ -1,4 +1,3 @@
-### Object Detection
 Real-time object detection capabilities include:
 - Live video and camera feed processing
 - Multi-object detection and tracking
