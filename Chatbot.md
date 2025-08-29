@@ -1,4 +1,3 @@
-### Chatbot
 Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 - Process and understand user text input
 - Generate contextually relevant responses
