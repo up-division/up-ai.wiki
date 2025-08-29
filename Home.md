@@ -35,8 +35,8 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 ## ⚡Quick Start Guide
 Download latest version [v1.0.0](https://github.com/up-division/up-ai/archive/refs/tags/v1.0.0.zip) and unzip it to up-ai folder
 
-🔧[Windows Installation](https://github.com/up-division/up-ai/wiki/AI-Examples-(Windows))  
-🐧[Linux Installation](https://github.com/up-division/up-ai/wiki/AI-Examples-(Linux))
+🔧[Windows Installation](https://github.com/up-division/up-ai/wiki/Windows-AI-Toolkit)  
+🐧[Linux Installation](https://github.com/up-division/up-ai/wiki/Linux-AI-Toolkit)
 
 
 ## 📊Benchmark tools
