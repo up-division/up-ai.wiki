@@ -1,4 +1,4 @@
-### Linux Installation
+### Linux Installation Steps
 1. Navigate to installation directory:
     ```bash
     cd up-ai
@@ -17,6 +17,6 @@
     ./start_app.sh
     ```
 
-### Demo
-1.  [Object Detection](https://github.com/up-division/up-ai/wiki/Object-Detection)  
-2.  [ChatBot](https://github.com/up-division/up-ai/wiki/Chatbot)  
+### Getting Started with AI Demos
+- [Object Detection](https://github.com/up-division/up-ai/wiki/Object-Detection)  
+- [ChatBot](https://github.com/up-division/up-ai/wiki/Chatbot)  
