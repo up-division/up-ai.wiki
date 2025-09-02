@@ -11,6 +11,7 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 * UP Xtreme i11
 * UP Xtreme i12
 * UP Xtreme i14
+* UP Xtreme ARL
 * UP Squared 6000
 * UP 4000
 * UP 7000
@@ -33,7 +34,7 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 | Nvidia GPU    | ✅                  | ✅                 | ✅           | ✅          |
 
 ## Quick Start Guide
-Download latest version [v1.0.0](https://github.com/up-division/up-ai/archive/refs/tags/v1.0.0.zip) and unzip it to up-ai folder
+Download [latest](https://github.com/up-division/up-ai/releases) release version and unzip it to up-ai folder
 
 
 ### Windows Installation
