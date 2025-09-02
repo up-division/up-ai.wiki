@@ -13,6 +13,7 @@
   * [**Windows**](https://github.com/up-division/up-ai/wiki#windows-installation)
   * [**Linux**](https://github.com/up-division/up-ai/wiki#linux-installation)
 * [**AI Examples**](https://github.com/up-division/up-ai/wiki#ai-examples)
+  * [**Edge-AI-Sizing-Tool**](https://github.com/up-division/up-ai/wiki#edge-ai-sizing-tool)
   * [**Chatbot**](https://github.com/up-division/up-ai/wiki#chatbot)
   * [**Object Detection**](https://github.com/up-division/up-ai/wiki#object-detection)
   * [**Benchmark tools**](https://github.com/up-division/up-ai/wiki#benchmark-tools)
