@@ -64,6 +64,11 @@ Download latest version [v1.0.0](https://github.com/up-division/up-ai/archive/re
     ```
 
 ## AI Examples
+### Edge-AI-Sizing-Tool
+The Edge AI Sizing Tool showcases the scalability and performance of AI use cases on Intel-based edge devices. With zero-code configuration, users can effortlessly set up AI applications by selecting inputs, accelerators, performance modes, and AI models. The tool provides real-time monitoring of system performance metrics, such as CPU and GPU usage, memory consumption, and inference speed, enabling users to optimize AI workflows and make informed decisions.
+
+![demo](https://github.com/up-division/up-ai/blob/master/docs/images/demo.gif)
+
 ### Chatbot
 Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 - Process and understand user text input
