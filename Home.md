@@ -28,7 +28,7 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 ### Operating System Support
 | AI Accelerator | Windows 10 21H2 LTSC | Windows 11 24H2 LTSC | Ubuntu 22.04 | Ubuntu 24.04 |
 |:-------------:|:--------------------:|:-------------------:|:------------:|:------------:|
-| Hailo 8       | ✅                  | ✅                 | ✅           | ❌          |
+| Hailo 8       | ✅                  | ✅                 | ✅           | ✅          |
 | Intel NPU     | ❌                  | ✅                 | ✅           | ✅          |
 | Intel  GPU    | ✅                  | ✅                 | ✅           | ✅          |
 | Nvidia GPU    | ✅                  | ✅                 | ✅           | ✅          |
