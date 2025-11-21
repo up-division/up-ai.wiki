@@ -34,7 +34,7 @@ The AAEON UP AI Toolkit is a comprehensive software solution designed to acceler
 | Nvidia GPU    | ✅                  | ✅                 | ✅           | ✅          |
 
 ## Quick Start Guide
-Download [latest](https://github.com/up-division/up-ai/releases) release version and unzip it to up-ai folder
+Download [latest](https://github.com/up-division/up-ai/archive/refs/heads/master.zip) release version and unzip it to up-ai folder
 
 
 ### Windows Installation
