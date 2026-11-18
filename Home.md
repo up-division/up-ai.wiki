@@ -68,6 +68,10 @@ Download [latest](https://github.com/up-division/up-ai/archive/refs/heads/master
 ### Edge-AI-Sizing-Tool
 The Edge AI Sizing Tool showcases the scalability and performance of AI use cases on Intel-based edge devices. With zero-code configuration, users can effortlessly set up AI applications by selecting inputs, accelerators, performance modes, and AI models. The tool provides real-time monitoring of system performance metrics, such as CPU and GPU usage, memory consumption, and inference speed, enabling users to optimize AI workflows and make informed decisions.
 
+- Path: `demos/edge-ai-sizing-tool`
+- Start / Stop: `start.bat` / `stop.bat` (Windows), `start.sh` / `stop.sh` (Linux)
+- Note: `start.bat`/`start.sh` launches the Next.js service in the background via PM2 and opens the browser almost immediately, while the backend service is usually not fully ready yet. Please wait a moment and reload the page before the UI shows up correctly.
+
 ![demo](https://github.com/up-division/up-ai/blob/master/docs/images/demo.gif)
 
 ### Chatbot
@@ -77,6 +81,9 @@ Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 - Enable natural conversational flow
 - Handle complex semantic and grammatical structures
 
+- Path: `demos/chatbot`
+- Start: `run.bat`
+
 ![chatbot](https://github.com/up-division/up-ai/blob/master/docs/images/chatbot.PNG)
 
 ### Object Detection
@@ -85,6 +92,9 @@ Real-time object detection capabilities include:
 - Multi-object detection and tracking
 - Support for various object classes (people, vehicles, animals, etc.)
 - Real-time performance optimization
+
+- Path: `demos/obj-detect`
+- Start: `run.bat`
 
 Note: The default camera index is set to 0, which corresponds to the first camera device.
 
