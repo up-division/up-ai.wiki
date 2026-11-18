@@ -76,10 +76,10 @@ The Edge AI Sizing Tool showcases the scalability and performance of AI use case
 
 ### Chatbot
 Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
-- Process and understand user text input
-- Generate contextually relevant responses
-- Enable natural conversational flow
-- Handle complex semantic and grammatical structures
+* Process and understand user text input
+* Generate contextually relevant responses
+* Enable natural conversational flow
+* Handle complex semantic and grammatical structures
 
 - Path: `demos/chatbot`
 - Start: `run.bat`
