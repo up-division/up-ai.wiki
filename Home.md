@@ -88,10 +88,10 @@ Our chatbot leverages advanced Natural Language Processing (NLP) technology to:
 
 ### Object Detection
 Real-time object detection capabilities include:
-- Live video and camera feed processing
-- Multi-object detection and tracking
-- Support for various object classes (people, vehicles, animals, etc.)
-- Real-time performance optimization
+* Live video and camera feed processing
+* Multi-object detection and tracking
+* Support for various object classes (people, vehicles, animals, etc.)
+* Real-time performance optimization
 
 - Path: `demos/obj-detect`
 - Start: `run.bat`
